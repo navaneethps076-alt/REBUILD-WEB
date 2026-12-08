@@ -1,0 +1,16 @@
+npm run dev{
+  "name": "rebuild-web-",
+  "version": "1.0.0",
+  "description": "Open `index.html` directly in a modern browser. No build step or framework is needed. Google Fonts, Unsplash images and GSAP load from their CDNs, so those features need an internet connection.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
